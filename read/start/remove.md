@@ -9,7 +9,25 @@ parent: 入門
 # 如何移除「Ventoy」
 
 
+
+
+## 前提
+
+> 以下「`/dev/sdc`」只是舉例，指的是您的「USB 隨身碟-代號」
+
+
 ## 方式一
+
+``` sh
+sudo wipefs -a /dev/sdc
+```
+
+> 以上的方法就可以抹除。
+
+
+> 以下是透過「`parted`」建立分割區的範例。
+
+## 範例一
 
 > 執行下面指令，建立新的「磁碟分割表」，不建立「分割區」。
 
@@ -33,7 +51,7 @@ Number  Start   End    Size   File system  Name  Flags
 ```
 
 
-## 方式二
+## 範例二
 
 > 執行下面指令，建立新的「磁碟分割表」，並建立「一個分割區」。
 
@@ -229,4 +247,3 @@ sudo parted /dev/sdc help mkpart
 ``` sh
 sudo parted /dev/sdc help print
 ```
-
