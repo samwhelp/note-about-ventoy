@@ -152,7 +152,7 @@ Number  Start   End     Size    Type     File system  Flags
 
 ## 格式化分割區
 
-執行下面指令，將「/dev/sdc3」格式化
+執行下面指令，將「`/dev/sdc3`」格式化
 
 ``` sh
 sudo mkfs.ext4 -F /dev/sdc3
