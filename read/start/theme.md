@@ -12,15 +12,24 @@ parent: 入門
 
 接下來紀錄，如何更換開機選單的佈景主題，
 
+
+
+
 ## 執行步驟
 
 * [下載](#下載)
 * [安裝](#安裝)
 * [概覽](#概覽)
 
+
+
+
 ## BigSur GRUB Theme
 
 * [BigSur GRUB Theme](https://www.gnome-look.org/p/1443844/) ([GitHub](https://github.com/Teraskull/bigsur-grub2-theme))
+
+
+
 
 ## 下載
 
@@ -29,6 +38,9 @@ parent: 入門
 ``` sh
 git clone https://github.com/Teraskull/bigsur-grub2-theme.git
 ```
+
+
+
 
 ## 安裝
 
