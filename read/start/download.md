@@ -9,11 +9,15 @@ parent: 入門
 # 如何下載「Ventoy」
 
 
+
+
 ## 下載點
 
 可以到「[https://github.com/ventoy/Ventoy/releases](https://github.com/ventoy/Ventoy/releases)」找到最新的版本。
 
-以下根據「[Ventoy 1.0.91 release](https://github.com/ventoy/Ventoy/releases/tag/v1.0.91)」為例。
+以下根據「[Ventoy 1.1.19 release](https://github.com/ventoy/Ventoy/releases/tag/v1.1.19)」為例。
+
+
 
 
 ## 操作步驟
@@ -23,35 +27,40 @@ parent: 入門
 * [概覽](#概覽)
 
 
+
+
 ## 下載
 
-執行下面指令，下載「[ventoy-1.0.91-linux.tar.gz](https://github.com/ventoy/Ventoy/releases/download/v1.0.91/ventoy-1.0.91-linux.tar.gz)」。
+執行下面指令，下載「[ventoy-1.1.19-linux.tar.gz](https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-linux.tar.gz)」。
 
 ``` sh
-wget -c 'https://github.com/ventoy/Ventoy/releases/download/v1.0.91/ventoy-1.0.91-linux.tar.gz'
+wget -c 'https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-linux.tar.gz'
 ```
 
-會下載一個檔案「ventoy-1.0.91-linux.tar.gz」。
+就會下載一個檔案「`ventoy-1.1.19-linux.tar.gz`」。
+
+
 
 
 ## 解壓縮
 
-接著執行下面的指令，解開「ventoy-1.0.91-linux.tar.gz」。
-
+接著執行下面的指令，解壓縮「`ventoy-1.1.19-linux.tar.gz`」這個檔案。
 
 ``` sh
-tar xf ventoy-1.0.91-linux.tar.gz
+tar xf ventoy-1.1.19-linux.tar.gz
 ```
 
-會產生一個資料夾「ventoy-1.0.91」。
+會產生一個資料夾「`ventoy-1.1.19`」。
+
+
 
 
 ## 概覽
 
-接著執行下面的指令，觀看資料夾「ventoy-1.0.91」。
+接著執行下面的指令，觀看資料夾「`ventoy-1.1.19`」。
 
 ``` sh
-ls -1 ventoy-1.0.91
+ls -1 ventoy-1.1.19
 ```
 
 顯示
@@ -75,16 +84,17 @@ VentoyWeb.sh
 WebUI
 ```
 
-執行下面的指令，樹狀觀看資料夾「ventoy-1.0.91」。
+
+執行下面的指令，樹狀結構觀看資料夾「`ventoy-1.1.19`」。
 
 ``` sh
-tree ventoy-1.0.91
+tree ventoy-1.1.19
 ```
 
 顯示
 
 ```
-ventoy-1.0.91
+ventoy-1.1.19
 ├── boot
 │   ├── boot.img
 │   └── core.img.xz
@@ -137,7 +147,9 @@ ventoy-1.0.91
 │   │   ├── Ventoy2Disk.qt5
 │   │   ├── vlnk.xz
 │   │   ├── vtoycli.xz
+│   │   ├── vtoygpt.xz
 │   │   └── xzcat
+│   ├── create_ventoy_iso_part_dm.sh
 │   ├── distro_gui_type.json
 │   ├── ENROLL_THIS_KEY_IN_MOKMANAGER.cer
 │   ├── i386
@@ -152,6 +164,7 @@ ventoy-1.0.91
 │   │   ├── Ventoy2Disk.qt5
 │   │   ├── vlnk.xz
 │   │   ├── vtoycli.xz
+│   │   ├── vtoygpt.xz
 │   │   └── xzcat
 │   ├── languages.json
 │   ├── mips64el
@@ -165,6 +178,7 @@ ventoy-1.0.91
 │   │   ├── Ventoy2Disk.qt5
 │   │   ├── vlnk.xz
 │   │   ├── vtoycli.xz
+│   │   ├── vtoygpt.xz
 │   │   └── xzcat
 │   ├── plugson.tar.xz
 │   ├── VentoyGTK.glade
@@ -173,6 +187,7 @@ ventoy-1.0.91
 │   └── x86_64
 │       ├── ash.xz
 │       ├── hexdump.xz
+│       ├── mkexfatfs_static.xz
 │       ├── mkexfatfs.xz
 │       ├── mount.exfat-fuse.xz
 │       ├── Plugson.xz
@@ -182,6 +197,7 @@ ventoy-1.0.91
 │       ├── Ventoy2Disk.qt5
 │       ├── vlnk.xz
 │       ├── vtoycli.xz
+│       ├── vtoygpt.xz
 │       └── xzcat
 ├── ventoy
 │   ├── ventoy_4k.disk.img.xz
@@ -242,10 +258,12 @@ ventoy-1.0.91
             ├── languages.js
             └── vtoy.js
 
-26 directories, 131 files
+26 directories, 137 files
 ```
+
+
 
 
 ## 接下來
 
-接下來，要了解[如何將「Ventoy」安裝到「隨身碟」](install)。
+接下來，要了解『[如何透過下指令的方式，將「Ventoy」安裝到「隨身碟」](install)』。
